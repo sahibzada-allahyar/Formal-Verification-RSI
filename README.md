@@ -8,6 +8,9 @@ Personal website: [Sahibzada Allahyar](https://sahibzada-allahyar.github.io)
 
 **Formal verification you can trust, and recursive self-improvement that can't cheat.**
 
+Millennium Harness is a harness for formal verification of mathematical proofs, and of anything else that can be written
+as a formal specification: software, business decisions, laws and more. The harness recursively self-improves.
+
 <sub>Formal verification · Lean 4 · Dafny · automated theorem proving · autoformalization · verified software engineering ·
 AI for mathematics and physics · recursive self-improvement (RSI) · reward hacking · AI safety</sub>
 
